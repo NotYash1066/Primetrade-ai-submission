@@ -1,0 +1,10 @@
+
+.DS_Store
+.env
+.omx/
+apps/*/.env
+apps/*/coverage
+apps/*/dist
+apps/*/node_modules
+node_modules
+npm-debug.log*
